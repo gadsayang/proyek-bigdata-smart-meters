@@ -1,0 +1,10 @@
+==================================================
+RINGKASAN HASIL BENCHMARKING (CSV VS PARQUET)
+==================================================
+Ukuran Folder CSV Mentah   : 5818.26 MB
+Ukuran Folder Parquet      : 412.30 MB (Hemat 92.9%)
+Waktu Konversi ETL         : 32.65 detik
+Waktu Eksekusi Query CSV   : 14.45 detik
+Waktu Eksekusi Query Parq  : 2.06 detik (Lebih cepat 85.8%)
+==================================================
+Lokasi Output Parquet: data/parquet/smart_meters_clean.parquet
