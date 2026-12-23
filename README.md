@@ -7,7 +7,7 @@ Proyek ini mengolah dan menganalisis data konsumsi energi listrik rumah tangga d
 1. **Fuji Aprian M (241011017)** – *Data Analyst 1* (Analisis Pola Konsumsi per Jam / *Peak Hours* & Pola Musiman per Bulan)
 2. **Gad** – *Lead Data Engineer* (ETL Lokal Fedora, Pembersihan Data, Benchmarking CSV vs Parquet, & Analisis Tarif Std vs ToU)
 3. **Anatasya Mustika Rahma (241011014)** – *Data Analyst 2* (Analisis Perbandingan Konsumsi Hari Kerja vs Akhir Pekan)
-4. **Afra Ridwan (241011004)** – *Data Analyst & Documentation* (Analisis Top 5 Rumah Tangga Konsumsi Tertinggi & Penyusunan Laporan)
+4. **Afra Ridwan (241011004)** – *Data Analyst & Documentation* (Analisis Top 5 Rumah Tangga Konsumsi Tertinggi)
 
 
 ## Hasil Benchmarking (CSV vs. Parquet)
